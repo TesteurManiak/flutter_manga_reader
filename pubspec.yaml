@@ -48,7 +48,7 @@ dependencies:
     path: packages/mangadex
   path: ^1.9.1
   path_provider: ^2.1.7
-  permission_handler: ^13.0.2
+  permission_handler: ^13.1.1
   protobuf: ^6.1.0
   scrollable_positioned_list: ^0.3.8
   shared_preferences: ^2.5.6
