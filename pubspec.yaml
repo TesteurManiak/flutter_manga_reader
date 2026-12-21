@@ -47,7 +47,7 @@ dependencies:
   mangadex:
     path: packages/mangadex
   path: ^1.9.1
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   permission_handler: ^13.0.2
   protobuf: ^6.1.0
   scrollable_positioned_list: ^0.3.8
